@@ -35,6 +35,73 @@ Imagine you are choosing between two restaurants based on customer rating scores
 **Standard Deviation ($s$)**: $6.0$ (High variation — hit-or-miss experience)<br>
 
 
+# Introduction to Statistics
+"So, the statistical way of thinking typically involves formulating a problem first and then collecting the data needed to solve that problem."
+
+Simple Explanation:
+1. Formulate the Problem: First, identify what problem you want to solve.
+2. Collect the Data: Gather relevant data to understand the problem.
+3. Analyze the Data: Apply statistical methods to analyze the collected data.
+4. Draw Conclusions: Use the results to make informed decisions.
+Example:
+
+Problem: Why are students getting low marks in exams?
+- Step 1: Identify the problem.
+- Step 2: Collect students' marks and attendance data.
+- Step 3: Analyze the data.
+- Step 4: Identify the reasons for low performance.
+
+
+"The machine learning way of looking at things typically says, 'Here is the data. Tell me what the data is telling you.' Many of my colleagues and I have..."
+
+Simple Explanation:
+
+In Machine Learning, we generally follow a data-driven approach.
+1. Collect the Data: Start with the available dataset.
+2. Explore the Data: Understand the patterns, trends, and relationships.
+3. Build a Model: Apply machine learning algorithms.
+4. Train the Model: Allow the model to learn from the data.
+5. Make Predictions: Use the trained model to predict outcomes or discover insights.
+Example: Student Performance Analysis
+
+Suppose we have student data containing:
+- Student attendance
+- Study hours
+- Assignment scores
+- Previous exam marks
+- Final exam results
+Instead of starting with a specific problem, we explore the available data to discover patterns.
+
+For example, we might discover that students who study more hours and maintain regular attendance tend to achieve higher marks.
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/5adfbd07-9623-4ead-8e5a-7f105e7f1720" />
+
+Simple Example for Students:
+- Statistical Thinking: Why are students failing? Collect attendance, study hours, and exam marks to investigate.
+- Machine Learning Thinking: Here is student data. Find patterns and predict which students are likely to fail.
+  
+Remember:
+- Statistics: Problem → Data → Analysis → Conclusion.
+- Machine Learning: Data → Learning → Model → Prediction.
+
+The question here is my data what can you say and the statistician answers with something like what do you want to know and the business guy says but that's why i want to hire you and the statistician says but if you don't tell me what you want to know how do i know what to tell you and this goes round and round no one's happy about this entire process so there's a difference in the way these.
+
+In this world the data is cheap and the question is expensive and you're paid for asking the right question in this world the question is cheap and the data is expensive.
+
+1. The first is called descriptive
+2. The second is called predictive
+3. The third is called prescriptive
+
+what is a descriptive problem the descriptive problem is a problem that says that this drive for me where i'm i'm losing my sales and when i'm losing my sales it just describes the problem for me it tells me where the problem is it locates
+The predictive problem says look at this data and give me an idea as to what might happen or what would happen if i change this that or the other so let's suppose i do the following kind of idea i say that let me relate my sales to my prices 
+
+<img width="1389" height="309" alt="image" src="https://github.com/user-attachments/assets/2c2d3ce5-84d8-485b-9e2c-64b7d66d70b7" />
+<img width="817" height="201" alt="image" src="https://github.com/user-attachments/assets/d8f160dd-3b70-40f0-bfde-7e099365c641" />
+
+
+
+
+
 # Data Warehouse Schema
 
 This diagram represents the relationships between warehouse, SKU,
