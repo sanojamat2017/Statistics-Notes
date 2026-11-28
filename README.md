@@ -124,7 +124,10 @@ Example: in an exit poll, the media asks "Which party will win?"
 State A diagram: the circle is the population (eligible voters, age > 18), and the x marks are the sampled voters.
 Conclusion: the sample's answers are used to predict the result for the whole state.
 
-
+Descriptive	Inferential
+Data used	The group you measured (the class)	A sample (the class) standing in for a larger group (the university)
+Goal	Summarize what you see	Draw conclusions beyond the data
+Class example	The mean age of this class is 22	Is a class mean of 22 typical for the whole university?
 
 
 
