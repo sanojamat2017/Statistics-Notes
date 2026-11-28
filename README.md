@@ -99,6 +99,34 @@ The predictive problem says look at this data and give me an idea as to what mig
 <img width="817" height="201" alt="image" src="https://github.com/user-attachments/assets/d8f160dd-3b70-40f0-bfde-7e099365c641" />
 
 
+<img width="1641" height="1261" alt="image" src="https://github.com/user-attachments/assets/2094e9e0-0adc-43c3-a636-9072454b467d" />
+
+1. Descriptive statistics describes the data you already have. If you record the marks of all 40 students in a class and report the average (72), you are only summarizing that group.
+2. Inferential statistics uses a sample to say something about a larger population. If you survey 1,000 voters and use the result to predict how the whole country will vote, you are drawing a conclusion beyond the data you measured.
+
+Descriptive statistics
+Question: What is the common age in your stats class?
+Method: Calculate Mean(Ages).
+Idea: You only describe the group you actually measured. If the ages in the class are 20, 22, 21, 23 and 24, the mean is 22. That number summarizes this class and says nothing beyond it.
+
+Inferential statistics
+Question: Are the ages of students in the classroom similar to the ages of the students in the university?
+Idea: The class is a sample (the small circle in your sketch). The university is the population (the big circle). You use the sample to conclude something about the population, which is the arrow between them.
+Example: The class mean is 22. You ask whether that is consistent with the university-wide average, say 21, or whether the class is unusually old or young.
+Typical tools: hypothesis tests and confidence intervals.
+
+
+# Sampling Technique
+<img width="1641" height="1261" alt="image" src="https://github.com/user-attachments/assets/f90bce22-59ac-4dfb-8913-b659e7281c74" />
+
+Definition: a sample is a subset of the population.
+Example: in an exit poll, the media asks "Which party will win?"
+State A diagram: the circle is the population (eligible voters, age > 18), and the x marks are the sampled voters.
+Conclusion: the sample's answers are used to predict the result for the whole state.
+
+
+
+
 
 
 
